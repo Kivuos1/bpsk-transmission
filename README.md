@@ -47,5 +47,5 @@ Where:
 
 ---
 
-## ⚙️ System Architecture
+
 
